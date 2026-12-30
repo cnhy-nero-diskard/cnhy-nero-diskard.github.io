@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>cnhy-nero-diskard</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Android apps, desktop software and automation by cnhy-nero-diskard, and the ideas behind them.">
+<link rel="canonical" href="https://cnhy-nero-diskard.github.io/"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://cnhy-nero-diskard.github.io/"><meta property="og:title" content="I build tools for problems I keep running into">
+<meta property="og:description" content="Android apps, desktop software and automation by cnhy-nero-diskard, and the ideas behind them.">
+<meta property="og:image" content="https://cnhy-nero-diskard.github.io/img/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17111d);--ink:light-dark(#1b1420,#f6f1fa);--soft:light-dark(#5c5264,#b9aec4);--gold:#f5b82e;--pink:#ff7d9d;--cobalt:#2c50c0;--lilac:#bba6f7;--green:#285c47;--teal:#8fd6d2;--dark:#1b1420}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anybody,"Arial Narrow",sans-serif;font-weight:750;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px);font-stretch:88%;max-width:19ch}h2{font-size:clamp(32px,4.4vw,50px);font-stretch:85%;max-width:18ch}h3{font-size:21px;font-stretch:100%}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:.2em}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,48px)}.band{padding-block:clamp(48px,7vw,96px)}
+.two{display:grid;gap:clamp(28px,5vw,72px);align-items:center}.txt{display:grid;gap:18px;align-content:start}
+.name{font-weight:700;font-size:18px}.links{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:650}.links a{padding-block:10px}.made{font-size:15px}.note{font-size:14px}
+button{font:650 16px/1.2 "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:8px 16px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;border-radius:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.on-gold{background:var(--gold);color:var(--dark)}.on-pink{background:var(--pink);color:var(--dark)}.on-cobalt{background:var(--cobalt);color:#fff}.on-lilac{background:var(--lilac);color:var(--dark)}.on-green{background:var(--green);color:#f5efe0}.on-teal{background:var(--teal);color:var(--dark)}.on-dark{background:var(--dark);color:#f6f1fa}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr}}@media(max-width:899px){.two>.txt{order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:8px}
+header a{padding-block:10px;text-decoration:none;font-weight:600}header a:hover{text-decoration:underline}header nav{display:flex;gap:22px}
+.hero{display:grid;gap:14px 40px;padding-block:clamp(20px,3vw,40px) 22px}.hero p{align-self:end}
+@media(min-width:900px){.hero{grid-template-columns:1.15fr 1fr}}
+.map{position:relative;height:clamp(440px,60vh,620px);margin-inline:3px}
+.map a{position:absolute;overflow:hidden;padding:12px 14px;text-decoration:none;display:flex;flex-direction:column;transition:left .5s,top .5s,width .5s,height .5s}
+.map a:hover{filter:brightness(1.07)}.map a:focus-visible{outline-offset:-7px}
+.map b{font-family:Anybody,"Arial Narrow",sans-serif;font-weight:800;line-height:1;white-space:nowrap;font-size:24px}
+.map i{font-style:normal;font-weight:550;line-height:1.3;margin-top:8px;max-width:34ch}.map s{text-decoration:none;margin-top:auto;font-size:14px;font-weight:600;white-space:nowrap}
+.under{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding-block:14px 26px}.under .note{color:var(--soft);flex:1 1 300px}
+.seg{display:flex}.seg button+button{margin-left:-2px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:600px){.map{height:600px}.map a{padding:9px 10px}.map i{font-size:15px}header nav{gap:18px}}
+</style>
+<header><div class="in"><a href="#top">cnhy-nero-diskard</a><nav aria-label="Main"><a href="#backlogium">Projects</a><a href="#method">Method</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="in hero"><h1>I build tools for problems I keep running into</h1>
+<p>Phone apps, desktop software and the automation behind them. This map is my public work. Pick a block to get the idea without digging through the repo.</p></div>
+<div class="map" id="map">
+<a class="on-gold" href="#backlogium"><b>Backlogium</b><i>A game backlog is a planning problem, so treat it like one.</i><s></s></a>
+<a class="on-green" href="#pawisdom"><b>Pawisdom</b><i>Let the model choose, never invent.</i><s></s></a>
+<a class="on-pink" href="#gremlyn"><b>Gremlyn</b><i>Reviewing and fixing shouldn’t share a clock.</i><s></s></a>
+<a class="on-cobalt" href="#airchive"><b>Airchive</b><i>A blank beats a believable wrong number.</i><s></s></a>
+<a class="on-teal" href="#privatium"><b>Privatium</b><i>Write like nobody’s reading.</i><s></s></a>
+<a class="on-lilac" href="#bytewhiffer"><b>Bytewhiffer</b><i>Read the index, skip the folders.</i><s></s></a>
+</div>
+<div class="in under"><div class="seg" role="group" aria-label="Size blocks by"><button id="by-c" aria-pressed="true">Size by commits</button><button id="by-l" aria-pressed="false">Size by code</button></div>
+<p class="note">Counted from the public repos on 30 December 2026. Lines of code are approximate and leave out tests.</p></div>
+
+<style>
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;margin-top:clamp(32px,5vw,60px)}
+.shots figure{flex:1 0 210px;max-width:290px;margin:0;scroll-snap-align:start}.shots img{width:100%;height:auto;display:block;border-radius:22px;border:6px solid var(--dark)}.shots figcaption{font-weight:650;margin-top:10px}
+.xp{background:#fff5dc;padding:clamp(18px,3vw,30px);display:grid;gap:14px}.xp svg{width:100%;height:210px;display:block}.xp input{width:100%;height:44px;accent-color:#1b1420;margin:0}.xp output{font:750 clamp(26px,3.4vw,38px)/1.05 Anybody,sans-serif;font-stretch:85%}
+</style>
+<section class="band on-gold" id="backlogium"><div class="in"><div class="two"><div class="txt">
+<p class="name">Backlogium</p><h2>A game backlog is a planning problem</h2>
+<p>Steam can tell me what I own and how long I’ve played. I wanted help with the next question: what do I play now, and will I finish it in time?</p>
+<p>Backlogium is an Android app that lets you focus on a few games, queue them, set deadlines and check whether the hours fit, using HowLongToBeat estimates or your own pace. Your synced library works offline, and the app can launch a game on a paired Windows PC.</p>
+<p><strong>The rule behind it:</strong> playtime earns XP, but once a game’s length is known, the rate falls to zero at twice its completionist time. Sinking hundreds of hours into one game stops paying, so progress comes from moving through the backlog.</p>
+<p class="made">Kotlin and Jetpack Compose, with a Windows companion and an optional cloud tracker.</p>
+<div class="links"><a href="https://github.com/cnhy-nero-diskard/Backlogium/releases/latest">Download the APK</a><a href="https://github.com/cnhy-nero-diskard/Backlogium">View the code</a></div></div>
+<div class="xp"><h3>XP from one 20-hour game</h3><svg id="xpc" role="img" aria-label="Curve of XP earned against hours played, flattening at 40 hours"></svg>
+<label for="hrs">Hours played: <strong id="hv">20</strong></label><input type="range" id="hrs" min="0" max="80" value="20"><output id="xo" for="hrs"></output><p class="note" id="xn"></p></div></div>
+<div class="shots" tabindex="0" role="group" aria-label="Backlogium screenshots">
+<figure><img src="img/backlogium-home.webp" width="540" height="1200" alt="Home screen with level, daily quest, streak and collections"><figcaption>Level, quest and deadlines</figcaption></figure>
+<figure><img src="img/backlogium-library.webp" width="540" height="1200" alt="Library screen with Focus games above the full Steam library" loading="lazy"><figcaption>Focus games first</figcaption></figure>
+<figure><img src="img/backlogium-history.webp" width="540" height="1200" alt="History screen listing play sessions by day" loading="lazy"><figcaption>Sessions by day</figcaption></figure>
+<figure><img src="img/backlogium-analytics.webp" width="540" height="1200" alt="Analytics screen with a 30-day play summary" loading="lazy"><figcaption>Where the time went</figcaption></figure></div>
+<p class="note">Version 2.0, showing a sample account.</p></div></section>
+
+<style>
+.pr{background:#fff;color:#1b1420;padding:clamp(18px,3vw,30px);display:grid;gap:16px}.pr code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace}.msg{display:grid;gap:4px;padding:14px 16px;background:#ffe6ec}.msg.bot{background:#eee9f3;margin-left:clamp(12px,4vw,40px)}
+.pr ol{margin:0 0 0 clamp(12px,4vw,40px);padding:0 0 0 20px;border-left:3px solid #ff7d9d;list-style:none;display:grid;gap:10px}
+.wide{margin-top:clamp(32px,5vw,60px)}.wide .scroll{overflow-x:auto}.wide img{display:block;width:100%;min-width:760px;height:auto}.wide figcaption{margin-top:12px}
+</style>
+<section class="band on-pink" id="gremlyn"><div class="in two">
+<div class="pr"><div class="msg"><strong>You, on line 48</strong><code>!RESOLVE</code><span>This retries forever once the token expires. Stop after three attempts.</span></div>
+<ol><li>Works in a separate checkout by default, so your own copy stays as it was</li><li>Hands the comment to a coding agent</li><li>Runs the checks you’ve set up, itself</li><li>Pushes a normal commit, never a force-push</li></ol>
+<div class="msg bot"><strong>Gremlyn</strong><span>Fixed: retries now stop after three attempts. Checks passed and the commit is on your branch.</span></div><p class="note">Example thread.</p></div>
+<div class="txt"><p class="name">Gremlyn</p><h2>Reviewing and fixing shouldn’t share a clock</h2>
+<p>I treat an idea, its first build and its corrections as three separate jobs. Corrections shouldn’t keep me waiting at the keyboard.</p>
+<p>With Gremlyn, I leave a review comment that starts with <strong>!RESOLVE</strong> and move on. It picks the comment up on my own machine, gets the fix made and replies on the thread.</p>
+<p><strong>The rule behind it:</strong> the agent doesn’t get to declare itself done. Gremlyn checks the result independently before anything is pushed.</p>
+<p class="made">TypeScript and Node, with a local dashboard. Runs Cline or OpenCode on Windows and macOS.</p>
+<div class="links"><a href="https://github.com/cnhy-nero-diskard/Gremlyn">View the code</a></div></div></div>
+<figure class="in wide"><div class="scroll" tabindex="0" role="group" aria-label="Gremlyn job screenshot"><img src="img/gremlyn-job.webp" width="1600" height="868" loading="lazy" alt="Gremlyn job page for a pull request. The agent finished, npm test failed, and the log shows publication blocked"></div><figcaption><strong>The rule at work:</strong> the agent finished, the tests failed, so nothing was pushed. Sample data.</figcaption></figure></section>
+
+<style>
+.meter{background:#fff;color:#1b1420;padding:clamp(18px,3vw,30px);display:grid;gap:18px}.pick{display:flex;flex-wrap:wrap;gap:8px}.pick [aria-pressed=true]{background:#2c50c0;color:#fff;border-color:#2c50c0}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:12px}.res div{padding:16px;background:#e9edf9}.res div+div{background:#2c50c0;color:#fff}.res strong{display:block;font:750 clamp(28px,4.4vw,50px)/1.1 Anybody,sans-serif;font-stretch:78%;margin-top:6px}
+.meter dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:6px 16px}.meter dd{margin:0;font-weight:700}#why{min-height:4.7em}
+.app{margin-top:clamp(40px,6vw,80px)}.app h3{font-size:clamp(24px,2.6vw,32px);line-height:1.1}.phones{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);max-width:560px;width:100%}.phones img{display:block;width:100%;height:auto;border:6px solid var(--dark);border-radius:clamp(18px,2.4vw,28px)}
+</style>
+<section class="band on-cobalt" id="airchive"><div class="in two"><div class="txt">
+<p class="name">Airchive</p><h2>A blank beats a believable wrong number</h2>
+<p>I wanted to know what my air conditioner uses through the day. LG’s official API has no live power reading, only a daily counter that resets at midnight.</p>
+<p>So Airchive reads that counter every five minutes and works out usage from the differences. A phone app shows the history next to the controls.</p>
+<p><strong>The rule behind it:</strong> every reading is stored with a reason. When the data can’t support a number, Airchive saves a blank and says why, and it never rewrites the raw reading.</p>
+<p class="made">Python, Firestore and Docker for the collector. Kotlin Multiplatform for the Android app.</p>
+<div class="links"><a href="https://github.com/cnhy-nero-diskard/Airchive-telemetry-poller">View the collector</a><a href="https://github.com/cnhy-nero-diskard/AirchiveApp">View the app</a></div></div>
+<div class="meter"><h3>What should it store?</h3><div class="pick" id="pick" role="group" aria-label="Situation"></div><dl id="rd"></dl>
+<div class="res" aria-live="polite"><div>Simple approach<strong id="nv"></strong></div><div>Airchive<strong id="av"></strong></div></div><p id="why"></p><p class="note">Example readings in kWh.</p></div></div>
+<div class="in two app"><div class="phones"><img src="img/airchive-energy.webp" width="540" height="1200" loading="lazy" alt="Energy screen reading 15.11 kWh, labelled incomplete coverage, 274 of 277 intervals, with the gaps drawn in"><img src="img/airchive-home.webp" width="540" height="1200" loading="lazy" alt="Home screen with temperature controls above today’s energy use"></div>
+<div class="txt"><h3>The gaps show up in the app too</h3><p>The Energy screen doesn’t just print a total. It says how much of the day that total covers, and marks each missing or odd reading where it happened.</p><p>Controls sit on the Home screen, next to today’s use. Saved history stays available offline.</p><p class="note">Sample data.</p></div></div></section>
+
+<style>
+.disk{background:var(--dark);color:#fff;padding:clamp(14px,2vw,22px);display:grid;gap:14px}#dm{position:relative;height:clamp(300px,36vw,400px);background:#2d2435}#dm span{position:absolute;border:1px solid #1b1420;font-size:13px;line-height:1.2;padding:5px;overflow:hidden;color:#1b1420;font-weight:600}
+</style>
+<section class="band on-lilac" id="bytewhiffer"><div class="in two"><div class="disk"><div class="pick"><button id="walk">Walk the folders</button><button id="turbo">Read the index</button></div><div id="dm" role="img" aria-label="Treemap of sample files, larger files drawn as larger blocks"></div><p id="ds" aria-live="polite"></p><p class="note">Illustration with made-up files, not a speed test.</p></div>
+<div class="txt"><p class="name">Bytewhiffer</p><h2>Read the index, skip the folders</h2>
+<p>Disk maps are the quickest way to see what’s eating your drive. SpaceSniffer’s map was the right idea, but I found it slow and dated.</p>
+<p>Bytewhiffer is a Windows app that draws the map while it scans. Click a block to go inside, or open the side panel for the biggest files and likely clean-ups.</p>
+<p><strong>The rule behind it:</strong> Windows drives formatted as NTFS already keep a table of every file. Turbo mode reads that table in one pass. It needs administrator rights, so it’s optional, and the ordinary scan always works without it.</p>
+<p class="made">Rust and egui. The map at the top of this page uses the same squarified layout method.</p>
+<div class="links"><a href="https://github.com/cnhy-nero-diskard/bytewhiffer/releases">See releases</a><a href="https://github.com/cnhy-nero-diskard/bytewhiffer">View the code</a></div></div></div></section>
+
+<section class="band on-green" id="pawisdom"><div class="in two"><div class="txt"><p class="name">Pawisdom</p><h2>Let the model choose, never invent</h2>
+<p>I log workouts as loose notes between sets. Type <strong>Row 40kg 10,10,8</strong> and the phone reads three sets at 40 kg, then shows them against last time.</p>
+<p><strong>The rule behind it:</strong> the app’s own code reads every weight, rep and set. AI only steps in for the vague parts, such as a comment or a missing exercise name, and it can only pick from options the app gives it.</p>
+<p>Only the line in question is sent, never the whole journal.</p>
+<p class="made">Flutter, for Android. You connect your own Firebase project, so there’s no shared server. Screenshots show sample data.</p><div class="links"><a href="https://github.com/cnhy-nero-diskard/pawisdom">View the code</a></div></div>
+<div class="phones"><img src="img/pawisdom-today.webp" width="400" height="880" loading="lazy" alt="Today screen with three sets of cable raises and last time’s reps"><img src="img/pawisdom-history.webp" width="400" height="880" loading="lazy" alt="History screen mixing workouts, weigh-ins and recovery notes"></div></div></section>
+<section class="band on-teal" id="privatium"><div class="in two"><div class="txt"><p class="name">Privatium</p><h2>Write like nobody’s reading</h2></div><div class="txt">
+<p>Because nobody is. Privatium is a journal for the thoughts you’d normally tidy up first. Add a mood, tag it, file it in a folder, or bring your old entries over from Diaro.</p>
+<p><strong>The rule behind it:</strong> only you hold the key. Entries are encrypted on your device and synced through your own Google Drive, with no server, analytics or AI. If you forget your password, a 24-word recovery code lets you back in.</p>
+<p class="made">Flutter, for Android and macOS. Rebuilt from an older web version.</p><div class="links"><a href="https://github.com/cnhy-nero-diskard/PrivatiumReworked">View the code</a></div></div></div></section>
+
+<style>
+.steps{display:grid;gap:3px;margin:clamp(28px,4vw,48px) 0 0;padding:0;list-style:none}.steps li{padding:24px;display:grid;gap:8px;align-content:start}
+@media(min-width:800px){.steps{grid-template-columns:3fr 2fr 3fr}}
+.mt{display:grid;gap:18px 48px}@media(min-width:900px){.mt{grid-template-columns:1fr 1fr;align-items:end}}
+</style>
+<section class="band" id="method"><div class="in"><div class="mt"><h2>I settle the idea before any code gets written</h2>
+<p>AI agents write much of the code in these repos. Choosing the problem, setting the rules and deciding what’s good enough is my job, and it’s where most of the thinking goes.</p></div>
+<ol class="steps"><li class="on-gold"><h3>Explore and specify</h3><p>I write down what should change, why, and what would count as wrong. The specs stay in the repo, so you can read how a decision was made.</p></li><li class="on-lilac"><h3>First build</h3><p>An agent works from the spec, with tests alongside.</p></li><li class="on-pink"><h3>Review and correct</h3><p>I go through the pull request with a second model and send back what isn’t right. Gremlyn exists to handle this step.</p></li></ol></div></section>
+
+<style>
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;background:var(--gold);color:var(--dark);font-weight:750;font-size:18px;text-decoration:none;border-radius:3px}.cta:hover{background:#ffcb57}
+footer{padding-block:20px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band on-dark" id="contact"><div class="in mt"><h2>Want to talk through one of these ideas?</h2>
+<div class="txt"><p>Questions, disagreements and better approaches are all welcome. Open an issue on the project’s repo, or find me on GitHub.</p>
+<div><a class="cta" href="https://github.com/cnhy-nero-diskard">Find me on GitHub</a></div></div></div></section>
+</main>
+<footer><div class="in"><span>cnhy-nero-diskard</span><a href="https://github.com/cnhy-nero-diskard?tab=repositories">All public repos</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Squarified treemap (Bruls, Huizing & van Wijk, 1999): sizes sorted high to low in, one box per size out.
+const squarify=(sizes,W,H)=>{const tot=sizes.reduce((a,b)=>a+b,0),ar=sizes.map(s=>s/tot*W*H),out=[];let x=0,y=0,w=W,h=H,i=0;
+ const worst=(r,s)=>{const t=r.reduce((a,b)=>a+b,0);return Math.max(s*s*Math.max(...r)/(t*t),t*t/(s*s*Math.min(...r)))};
+ while(i<ar.length){const s=Math.min(w,h),row=[ar[i++]];while(i<ar.length&&worst([...row,ar[i]],s)<=worst(row,s))row.push(ar[i++]);
+  const t=row.reduce((a,b)=>a+b,0)/s;let p=0;for(const a of row){const l=a/t;out.push(w>=h?[x,y+p,t,l]:[x+p,y,l,t]);p+=l}
+  if(w>=h){x+=t;w-=t}else{y+=t;h-=t}}return out};
+
+// Hero map
+const data={Backlogium:[2059,137500],Pawisdom:[365,19900],Gremlyn:[333,158000],Airchive:[331,81900],Privatium:[114,18400],Bytewhiffer:[104,8800]};
+const map=$('map'),els=[...map.children];let mode=0;
+const fit=(b,w,h)=>{const m=(f,s)=>{b.style.fontSize=f+'px';b.style.fontStretch=s+'%';const r=document.createRange();r.selectNodeContents(b);return r.getBoundingClientRect().width};
+ let f=Math.min(h*.42,130);const n=m(f,50);if(n>w)f=Math.max(13,f*w/n*.98);let lo=50,hi=150;for(let i=0;i<7;i++){const c=(lo+hi)/2;m(f,c)<=w?lo=c:hi=c}m(f,lo)};
+const lay=()=>{const W=map.clientWidth,H=map.clientHeight,o=[...els].sort((a,b)=>data[b.children[0].textContent][mode]-data[a.children[0].textContent][mode]);
+ squarify(o.map(e=>data[e.children[0].textContent][mode]),W,H).forEach(([x,y,w,h],i)=>{const e=o[i],[b,t,c]=e.children,v=data[b.textContent][mode];w-=3;h-=3;
+  Object.assign(e.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});fit(b,w-(W<600?22:30),h-24);
+  t.hidden=w<120||h<(w<200?175:130);t.style.display=t.hidden?'none':'';t.style.fontSize=w>420&&h>300?'21px':'';c.textContent=v.toLocaleString('en')+(w<130?'':mode?' lines':' commits')})};
+const set=m=>{mode=m;$('by-c').setAttribute('aria-pressed',!m);$('by-l').setAttribute('aria-pressed',!!m);lay()};
+$('by-c').onclick=()=>set(0);$('by-l').onclick=()=>set(1);
+const roMap=new ResizeObserver(lay);roMap.observe(map);document.fonts?.ready.then(lay);
+
+// Backlogium's real XP rule: rate falls to zero at twice the completionist length
+const Z=2400,xp=h=>Math.round(Z/5*(1-(1-Math.min(h*60,Z)/Z)**5));
+const draw=()=>{const s=$('xpc'),W=s.clientWidth,H=210,h=+$('hrs').value,X=v=>8+v/80*(W-16),Y=v=>H-28-v/480*(H-60),p=[];for(let i=0;i<=80;i++)p.push(X(i)+','+Y(xp(i)));
+ s.innerHTML=`<path d="M${X(0)},${Y(0)}L${p.join('L')}L${X(80)},${Y(0)}Z" fill="#f5b82e"/><path d="M${p.join('L')}" fill="none" stroke="#1b1420" stroke-width="3"/><path d="M${X(40)},${Y(480)}V${Y(0)}" stroke="#1b1420" stroke-dasharray="4 4"/><g font-size="14" font-weight="600" fill="#1b1420"><text x="${X(40)}" y="18" text-anchor="middle">Nothing more after 40 hours</text><text x="${X(0)}" y="${H-6}">0 h</text><text x="${X(40)}" y="${H-6}" text-anchor="middle">40 h</text><text x="${X(80)}" y="${H-6}" text-anchor="end">80 h</text></g><circle cx="${X(h)}" cy="${Y(xp(h))}" r="9" fill="#1b1420" stroke="#fff5dc" stroke-width="3"/>`;
+ $('hv').textContent=h;$('xo').textContent=xp(h)+' XP earned';const nx=xp(h+1)-xp(h);$('xn').textContent=h>=40?'Another hour here earns nothing. Time to pick a new game.':nx<1?'Another hour here earns less than 1 XP.':`Another hour here earns about ${nx} XP. The first hour earned ${xp(1)}.`};
+$('hrs').oninput=draw;const roXp=new ResizeObserver(draw);roXp.observe($('xpc').parentElement);
+
+// Airchive's storage rules
+const cases=[['Midnight reset',[['Last reading yesterday','8.732'],['LG’s final total for yesterday','8.751'],['First reading today','0.021']],'−8.711','0.040','The counter restarted. Airchive adds what was left of yesterday to what today has used so far.'],
+['Missed polls',[['Reading at 12:00','2.100'],['Reading at 12:15','2.190']],'0.090','0.090','Same number, but Airchive marks it as covering 15 minutes, so it can’t pass for a five-minute spike.'],
+['Counter drops',[['Previous reading','2.190'],['Reading now','2.150']],'−0.040','Blank','An air conditioner can’t give energy back. LG revised its figure, so the reading is kept and flagged with no usage.'],
+['Request fails',[['Previous reading','2.190'],['Reading now','None']],'0.000','Blank','Reusing the old reading would claim the unit used nothing. Airchive records that it doesn’t know.']];
+const show=i=>{const c=cases[i];[...$('pick').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('rd').innerHTML=c[1].map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');$('nv').textContent=c[2];$('av').textContent=c[3];$('why').textContent=c[4]};
+$('pick').innerHTML=cases.map(c=>`<button>${c[0]}</button>`).join('');[...$('pick').children].forEach((b,i)=>b.onclick=()=>show(i));show(0);
+
+// Bytewhiffer illustration
+const col={mp4:'#ff7d9d',zip:'#f5b82e',psd:'#8fd6d2',exe:'#bba6f7',wav:'#ffffff'},nm=['holiday','backup','poster','setup','session','clip','archive','cover','game','take'],ex=Object.keys(col);
+const files=Array.from({length:44},(_,i)=>({n:nm[i*7%10]+(i>9?i:'')+'.'+ex[i*3%5],e:ex[i*3%5],s:900/(1+i*.55)})),walkOrder=files.map((f,i)=>[(i*17+23)%44,f]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);let timer=0;
+const paint=l=>{const d=$('dm'),o=[...l].sort((a,b)=>b.s-a.s);d.innerHTML=o.length?squarify(o.map(f=>f.s),d.clientWidth,d.clientHeight).map(([x,y,w,h],i)=>`<span style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${col[o[i].e]}">${w>84&&h>28?o[i].n:''}</span>`).join(''):''};
+const done=t=>{clearInterval(timer);timer=0;paint(files);$('ds').textContent=t};
+$('walk').onclick=()=>{clearInterval(timer);const end='Done. The map filled in as each folder was opened.';if(calm)return done(end);let n=0;timer=setInterval(()=>{n++;paint(walkOrder.slice(0,n));$('ds').textContent=`Opening folders: ${n} of ${files.length} files found`;if(n>=files.length)done(end)},60)};
+$('turbo').onclick=()=>{clearInterval(timer);const end='Done. One read of the drive’s own file table, then the whole map at once.';if(calm)return done(end);paint([]);$('ds').textContent='Reading the file table';timer=setInterval(()=>done(end),500)};
+$('ds').textContent='44 sample files, bigger files drawn bigger.';const roDisk=new ResizeObserver(()=>{if(!timer)paint(files)});roDisk.observe($('dm'));
+}
+</script>
+</body></html>
